@@ -79,6 +79,7 @@ A curated list of awesome custom GPTs. Inspired by [awesome-chatgpt-store](https
 * [Anime Art Creator](https://gptstore.ai/gpts/HTX5isqUGs-anime-art-creator) - Expert in creating & editing anime-style images.
 * [Logo Crafter](https://gptstore.ai/gpts/IgZqEnO4vf-logo-crafter) - Create flat, sleek, custom logos.
 * [Thumbnail Sketcher](https://gptstore.ai/gpts/lRIqkqVLk-thumbnail-sketcher) - Create blog thumbnails.
+* [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Monetization
 * [YouTube Strategist](https://gptstore.ai/gpts/thzW_3c1Ip-youtube-strategist) - Friendly YouTube content and monetization advisor.
